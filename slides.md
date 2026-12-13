@@ -178,7 +178,7 @@ Key figures from the paper:
 
 The message: multiple-choice scores can overstate how much a model really knows about a culture. That matters for anyone in this room building benchmarks for Indian languages too.
 
-Check before the talk: the paper page I read did not list author affiliations. Add them if you want to name the institutions.
+The authors are at Universiti Malaya (arXiv paper page, checked 13 December 2026).
 -->
 
 ---
@@ -323,7 +323,7 @@ class: has-source
 <!--
 About 3 minutes.
 
-MalayPrag is very recent: EMNLP 2026, by authors at Nanyang Technological University with US collaborators. It looks at colloquial Malay discourse particles, mainly kan and ke, which signal things like stance, agreement and emotion.
+MalayPrag is very recent: EMNLP 2026 main conference, by authors at Nanyang Technological University with collaborators at the University of Mississippi and Indiana University (ACL Anthology and arXiv, checked 13 December 2026). It looks at colloquial Malay discourse particles, mainly kan and ke, which signal things like stance, agreement and emotion.
 
 Ten off-the-shelf models were asked to name the pragmatic function of a particle. From the raw utterance they averaged 28.0%. With five linguist-designed attributes (epistemic stance, listener agreement, emotion, question type and particle position) they reached 52.5%. Chain-of-thought prompting alone reached only 32.4%.
 
@@ -355,7 +355,7 @@ class: has-source
 <p class="body">Character error rate, lower is better.</p>
 </div>
 </div>
-<p class="source">Escobar Varela et al., Advancing OCR and Word Sense Disambiguation for the Jawi Script using LLMs and VLMs, National University of Singapore, DH2025 [check venue]</p>
+<p class="source">Escobar Varela et al., Advancing OCR and Word Sense Disambiguation for the Jawi Script using LLMs and VLMs, National University of Singapore, 2025</p>
 </div>
 
 <!--
@@ -365,9 +365,9 @@ Jawi, the Arabic-based script for Malay, matters for religion, heritage, manuscr
 
 They also tackled ambiguity: the form shown here, bntng, can stand for five different words. A fine-tuned SEA-LION model picked the right one 99.2% of the time on its validation set, but only for this one form, so it is a proof of concept.
 
-Check before the talk: the paper says this form maps to five words but my summary of it did not list them. Bintang is a safe example; confirm the others in the paper if you want to say them aloud.
+The paper gives the five readings of bntng as banteng (wild ox), banting (throw down), bentang (spread out), benteng (fortification) and bintang (star).
 
-Venue: the PDF is named dh2025, which suggests the Digital Humanities 2025 conference. I could not confirm that, so the slide says check venue.
+Venue: neither the paper nor the project site names a conference. The file is named dh2025, which hints at Digital Humanities 2025, but that is not confirmed, so the slide cites it as an NUS paper.
 
 The lesson: very small, well-made datasets can transform results for a script that general models barely see. The same holds for Indian scripts and for romanised writing.
 -->
@@ -398,7 +398,7 @@ About 2 minutes.
 
 Walk down the table. The point is not that Malay has nothing; it is that each layer has one or two resources, mostly built by single teams, many of them multiple-choice, and the layers closest to how people actually speak are the thinnest.
 
-Named entities: the open Malay NER dataset (Fu, Lin, Yang and Jiang, arXiv 2021) has 28,991 sentences and over 384,000 tokens. It was a preprint when I checked; confirm whether it was later published at a venue if you want to name one.
+Named entities: the open Malay NER dataset (Fu, Lin, Yang and Jiang, arXiv 2021) has 28,991 sentences and over 384,000 tokens. These figures are from the arXiv preprint. A later journal version, Towards Malay named entity recognition (Connection Science, vol. 35, 2023), reports 20,146 sentences, so if you cite the journal, use that figure.
 
 Jawi: the NUS OCR work used 1,139 sentences from Warta Malaya, 911 of them for training.
 
@@ -512,7 +512,7 @@ IndicParam (November 2025, IIM Indore and BharatGen) has 13,207 questions in 11 
 
 The audience knows these better than you do. Present them as the mirror image of the Malay results and invite them to compare.
 
-Check before the talk: MILU is usually described as an AI4Bharat and IBM Research India benchmark. The paper page I read did not show affiliations, so confirm before naming them.
+MILU is from AI4Bharat with IBM Research India (IndiaAI, checked 13 December 2026).
 -->
 
 ---
@@ -630,8 +630,8 @@ Add your contact details before the talk.
 <p>Susanto, Y. et al. (2025). SEA-HELM: Southeast Asian Holistic Evaluation of Language Models. arXiv 2502.14301.</p>
 </div>
 <div class="col refs">
-<p>Al Giptiah Binte Yusoff Mariah et al. (2026). Can Large Language Models Handle Discourse Particles? A Case Study of Colloquial Malay. EMNLP 2026.</p>
-<p>Escobar Varela, M. et al. (2025). Advancing OCR and Word Sense Disambiguation for the Jawi Script using LLMs and VLMs. NUS. [check venue]</p>
+<p>Al Giptiah Binte Yusoff Mariah et al. (2026). Can Large Language Models Handle Discourse Particles? A Case Study of Colloquial Malay. Proceedings of EMNLP 2026, 33073–33092.</p>
+<p>Escobar Varela, M. et al. (2025). Advancing OCR and Word Sense Disambiguation for the Jawi Script using LLMs and VLMs. National University of Singapore.</p>
 <p>Fu, Y., Lin, N., Yang, Z. and Jiang, S. (2021). An Open-Source Dataset and A Multi-Task Model for Malay Named Entity Recognition. arXiv 2109.01293.</p>
 <p>Verma, S. et al. (2025). MILU: A Multi-task Indic Language Understanding Benchmark. NAACL 2025.</p>
 <p>Maheshwari, A. et al. (2025). IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages. arXiv 2512.00333.</p>
@@ -640,5 +640,5 @@ Add your contact details before the talk.
 </div>
 
 <!--
-Leave this up during questions if you like, or show it at the end. Two items are marked for checking: the Jawi paper’s venue, and (in the notes elsewhere) author affiliations for MILU and MyCulture. The Star reported Ilmu-Nemo-30B on 17 March 2026; it is mentioned in the notes only.
+Leave this up during questions if you like, or show it at the end. All references were checked on 13 December 2026. The Jawi paper names no venue, so it is cited as a National University of Singapore paper. The Star reported Ilmu-Nemo-30B on 17 March 2026; it is mentioned in the notes only.
 -->
