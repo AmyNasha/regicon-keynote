@@ -2,8 +2,8 @@
 theme: none
 title: "Generative AI for under-resourced languages: lessons from Malay"
 info: |
-  RegICON keynote. Universiti Putra Malaysia.
-author: "[Your name]"
+  RegICON 2026 keynote, 20 December 2026. Universiti Putra Malaysia.
+author: "Nurul Amelina Nasharuddin"
 canvasWidth: 1920
 aspectRatio: 16/9
 colorSchema: light
@@ -26,12 +26,13 @@ class: tint
 <h1>Generative AI for under-resourced languages: lessons from Malay</h1>
 <p class="lead">What changed, what still breaks, and what Malaysia and India can build together</p>
 <div class="spacer"></div>
-<p>[Your name and title]</p>
+<p>Nurul Amelina Nasharuddin</p>
 <p>Faculty of Computer Science and Information Technology, Universiti Putra Malaysia</p>
+<p>RegICON 2026 · Regional International Conference on Natural Language Processing · 20 December 2026</p>
 </div>
 
 <!--
-Cover. Up while you are introduced, then thank the organisers and say why they asked for a Malay focus. Fill in your name, title and the date before the talk.
+Cover. Up while you are introduced, then thank the organisers and say why they asked for a Malay focus. Add your job title after your name if you want it shown.
 -->
 
 ---
@@ -595,7 +596,7 @@ class: tint
 <h1>Terima kasih</h1>
 <p class="lead">Thank you. I’d love to hear where your languages meet the same problems.</p>
 <div class="spacer"></div>
-<p>[Your name] · [email] · Universiti Putra Malaysia</p>
+<p>Nurul Amelina Nasharuddin · [email] · Universiti Putra Malaysia</p>
 </div>
 
 <!--
