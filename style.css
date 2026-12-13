@@ -183,3 +183,7 @@ td.ph { color: #736C76; font-style: italic; }
 .slidev-vclick-target { transition: opacity 500ms ease-out, transform 500ms ease-out; }
 .slidev-vclick-hidden { opacity: 0 !important; transform: translateY(16px); pointer-events: none; }
 tr.slidev-vclick-hidden { transform: none; }
+
+/* Partner logos on the cover */
+.logos { display: flex; align-items: center; gap: 56px; margin: -40px 0 48px; }
+.logos img { height: 120px; width: auto; display: block; }
