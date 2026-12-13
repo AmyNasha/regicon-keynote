@@ -23,9 +23,9 @@ class: tint
 
 <div class="slide slide-cover">
 <div class="logos">
-<img src="./logos/upm.png" alt="Universiti Putra Malaysia">
-<img src="./logos/regicon.png" alt="RegICON">
+<img class="home" src="./logos/upm-putra.png" alt="Universiti Putra Malaysia and PUTRA">
 <img src="./logos/gauhati.png" alt="Gauhati University">
+<img src="./logos/regicon.png" alt="RegICON">
 </div>
 <p class="eyebrow">RegICON keynote</p>
 <h1>Generative AI for under-resourced languages: lessons from Malay</h1>

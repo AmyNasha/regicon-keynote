@@ -187,3 +187,4 @@ tr.slidev-vclick-hidden { transform: none; }
 /* Partner logos on the cover */
 .logos { display: flex; align-items: center; gap: 56px; margin: -40px 0 48px; }
 .logos img { height: 120px; width: auto; display: block; }
+.logos img.home { margin-right: 48px; }
